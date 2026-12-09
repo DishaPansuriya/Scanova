@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "747677296982",
+    "project_id": "scanova-dc6ad",
+    "storage_bucket": "scanova-dc6ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747677296982:android:ff02735147e064fc94cef7",
+        "android_client_info": {
+          "package_name": "com.scanova"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "747677296982-p33go3cq3ge3i7gd7mb9ob0u8fvn8icq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2Xqa60cSHGNnB2uVz9IC7o79DIE7xpQo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "747677296982-p33go3cq3ge3i7gd7mb9ob0u8fvn8icq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
